@@ -1,5 +1,5 @@
 # Build the manager binary
-FROM golang:1.25.5 AS builder
+FROM golang:1.27.5@sha256:6d027efad34ec364b07fab03a7e27202f8be911509c6145fd7c35cdc5f251f3c AS builder
 ARG TARGETOS
 ARG TARGETARCH
 
