@@ -5,7 +5,7 @@ go 1.25.1
 tool github.com/golangci/golangci-lint/v2/cmd/golangci-lint
 
 require (
-	dario.cat/mergo v1.0.2
+	dario.cat/mergo v1.1.0
 	github.com/caarlos0/env/v11 v11.3.1
 	github.com/cloudflare/cloudflare-go v0.116.0
 	github.com/go-logr/logr v1.4.3
